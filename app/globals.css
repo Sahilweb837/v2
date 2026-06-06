@@ -1,26 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 :root {
+  --header-height: 3.5rem;
+  --first-color: #ff5532;
+  --second-color: #575757;
+  --text-color: #111;
+  --body-color: #fff;
+  --shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+  --normal-font-size: .938rem;
+  --small-font-size: .813rem;
+  --smaller-font-size: .75rem;
+  --z-tooltip: 10;
+  --z-fixed: 100;
+  
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #111111;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--first-color);
+  --color-secondary: var(--second-color);
+  --font-sans: "Poppins", sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --body-color: #0a0a0a;
+    --text-color: #ededed;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", sans-serif;
 }
